@@ -10,6 +10,10 @@ leaderboard contains **synthetic software-test votes**, not measured model perfo
 The 48 new challenge candidates are AI-authored and await native-speaker review.
 This release does not establish SOTA or a validated population benchmark.
 
+[Try the static demo](https://shuorenhua.anormalm.com/) · [Open the wide view](https://shuorenhua.anormalm.com/wide/)
+
+The demo uses synthetic votes. To export work saved on the [original workbench](https://human-bench-sandy.vercel.app/), open it in the same browser you used before.
+
 ## Run locally
 
 From this repository directory, without activating a virtual environment:
